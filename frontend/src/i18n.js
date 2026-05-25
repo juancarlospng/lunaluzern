@@ -131,6 +131,7 @@ export const dict = {
       },
     },
     sticky: "Guest List",
+    unavailable: "Not available right now",
   },
   de: {
     nav: {
@@ -264,5 +265,6 @@ export const dict = {
       },
     },
     sticky: "Gästeliste",
+    unavailable: "Momentan nicht verfügbar",
   },
 };

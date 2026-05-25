@@ -1,6 +1,7 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
+import { UnavailableCTA } from "@/components/site/UnavailableCTA";
 import { Sparkles, Instagram, DoorOpen } from "lucide-react";
 
 export const FinalCTA = () => {
@@ -30,10 +31,13 @@ export const FinalCTA = () => {
             {t.finalCta.desc}
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-            <a href="#" className="btn-gold" data-testid="final-cta-guestlist">
+            <UnavailableCTA
+              testId="final-cta-guestlist"
+              className="btn-gold"
+            >
               <Sparkles className="h-3.5 w-3.5" />
               {t.finalCta.btn1}
-            </a>
+            </UnavailableCTA>
             <a href="#vip" className="btn-secondary" data-testid="final-cta-vip">
               <DoorOpen className="h-3.5 w-3.5" />
               {t.finalCta.btn2}

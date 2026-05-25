@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useLang } from "@/context/LangContext";
+import { UnavailableCTA } from "@/components/site/UnavailableCTA";
 import { Sparkles } from "lucide-react";
 
 export const StickyCTA = () => {
@@ -12,18 +13,21 @@ export const StickyCTA = () => {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
   return (
-    <a
-      href="#final-cta"
-      data-testid="sticky-cta"
-      className={`sticky-cta btn-gold transition-all duration-500 ${
+    <div
+      className={`sticky-cta transition-all duration-500 ${
         visible
           ? "translate-y-0 opacity-100"
           : "pointer-events-none translate-y-6 opacity-0"
       }`}
-      style={{ boxShadow: "0 16px 50px -10px rgba(212,175,55,0.5)" }}
     >
-      <Sparkles className="h-3.5 w-3.5" />
-      {t.sticky}
-    </a>
+      <UnavailableCTA
+        testId="sticky-cta"
+        className="btn-gold"
+        side="top"
+      >
+        <Sparkles className="h-3.5 w-3.5" />
+        {t.sticky}
+      </UnavailableCTA>
+    </div>
   );
 };

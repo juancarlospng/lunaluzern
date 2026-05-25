@@ -1,6 +1,7 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
+import { UnavailableCTA } from "@/components/site/UnavailableCTA";
 import { Sparkles, ArrowUpRight } from "lucide-react";
 
 const BG_TEXTURE =
@@ -43,14 +44,13 @@ export const Weekend = () => {
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
               {t.weekend.desc}
             </p>
-            <a
-              href="#final-cta"
+            <UnavailableCTA
+              testId="weekend-cta"
               className="btn-gold mt-8"
-              data-testid="weekend-cta"
             >
               <Sparkles className="h-3.5 w-3.5" />
               {t.weekend.cta}
-            </a>
+            </UnavailableCTA>
           </div>
           <div ref={r2} className="reveal md:col-span-5">
             <div className="relative overflow-hidden rounded-3xl border border-white/10">

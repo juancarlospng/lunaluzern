@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useLang } from "@/context/LangContext";
 import { LunaWordmark } from "@/components/site/MoonGlyph";
+import { UnavailableCTA } from "@/components/site/UnavailableCTA";
 import { Menu, X, Instagram } from "lucide-react";
 
 export const Navbar = () => {
@@ -87,13 +88,13 @@ export const Navbar = () => {
             <Instagram className="h-4 w-4" />
           </a>
 
-          <a
-            href="#final-cta"
-            data-testid="nav-guestlist"
+          <UnavailableCTA
+            testId="nav-guestlist"
             className="hidden md:inline-flex btn-primary"
+            side="bottom"
           >
             {t.nav.guestList}
-          </a>
+          </UnavailableCTA>
 
           <button
             className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 lg:hidden"
@@ -171,14 +172,13 @@ export const Navbar = () => {
                 <Instagram className="h-4 w-4 text-white" />
               </a>
             </div>
-            <a
-              href="#final-cta"
-              onClick={() => setOpen(false)}
-              data-testid="mobile-guestlist"
+            <UnavailableCTA
+              testId="mobile-guestlist"
               className="btn-primary mt-6"
+              side="top"
             >
               {t.nav.guestList}
-            </a>
+            </UnavailableCTA>
           </nav>
         </div>
       )}

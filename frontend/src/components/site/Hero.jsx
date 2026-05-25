@@ -1,5 +1,6 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
+import { UnavailableCTA } from "@/components/site/UnavailableCTA";
 import { ArrowDown, Sparkles } from "lucide-react";
 
 const HERO_BG = "/photos/PL125302_lg.jpg";
@@ -72,14 +73,13 @@ export const Hero = () => {
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a
-              href="#final-cta"
+            <UnavailableCTA
+              testId="hero-cta-guestlist"
               className="btn-gold"
-              data-testid="hero-cta-guestlist"
             >
               <Sparkles className="h-3.5 w-3.5" />
               {t.hero.cta1}
-            </a>
+            </UnavailableCTA>
             <a
               href="#game-center"
               className="btn-secondary"

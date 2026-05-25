@@ -1,6 +1,7 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
+import { UnavailableCTA } from "@/components/site/UnavailableCTA";
 import { ArrowUpRight, Calendar } from "lucide-react";
 
 const EVENTS = [
@@ -126,14 +127,13 @@ const EventCard = ({ event, lang, index, cta }) => {
           {event.name}
         </h3>
         <p className="text-sm text-white/60">{event.short[lang] || event.short.en}</p>
-        <a
-          href="#final-cta"
-          className="mt-auto inline-flex items-center gap-1 pt-4 font-display text-[11px] uppercase tracking-[0.22em] text-white/85 transition-colors hover:text-white"
-          data-testid={`event-cta-${index}`}
+        <UnavailableCTA
+          testId={`event-cta-${index}`}
+          className="mt-auto inline-flex items-center gap-1 pt-4 font-display text-[11px] uppercase tracking-[0.22em] text-white/85 transition-colors hover:text-white bg-transparent border-0 p-0 self-start"
         >
           {cta}
           <ArrowUpRight className="h-3.5 w-3.5" />
-        </a>
+        </UnavailableCTA>
         <div
           aria-hidden
           className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition-opacity duration-500 group-hover:opacity-100"

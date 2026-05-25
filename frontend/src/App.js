@@ -1,6 +1,7 @@
 import React from "react";
 import "@/App.css";
 import { LangProvider } from "@/context/LangContext";
+import { TooltipProvider } from "@/components/ui/tooltip";
 import { Navbar } from "@/components/site/Navbar";
 import { Hero } from "@/components/site/Hero";
 import { About } from "@/components/site/About";
@@ -18,32 +19,34 @@ import { StickyCTA } from "@/components/site/StickyCTA";
 function App() {
   return (
     <LangProvider>
-      <div className="bg-luna-black text-white antialiased" data-testid="app-root">
-        <Navbar />
-        <main>
-          <Hero />
-          <About />
-          <Marquee
-            items={[
-              "Game Center",
-              "Lounge",
-              "Nightclub",
-              "Private Rooms",
-              "Friday · Saturday",
-              "Luzern · Emmenbrücke",
-            ]}
-          />
-          <Weekend />
-          <GameCenter />
-          <VIP />
-          <Gallery />
-          <Events />
-          <Location />
-          <FinalCTA />
-        </main>
-        <Footer />
-        <StickyCTA />
-      </div>
+      <TooltipProvider delayDuration={120} skipDelayDuration={300}>
+        <div className="bg-luna-black text-white antialiased" data-testid="app-root">
+          <Navbar />
+          <main>
+            <Hero />
+            <About />
+            <Marquee
+              items={[
+                "Game Center",
+                "Lounge",
+                "Nightclub",
+                "Private Rooms",
+                "Friday · Saturday",
+                "Luzern · Emmenbrücke",
+              ]}
+            />
+            <Weekend />
+            <GameCenter />
+            <VIP />
+            <Gallery />
+            <Events />
+            <Location />
+            <FinalCTA />
+          </main>
+          <Footer />
+          <StickyCTA />
+        </div>
+      </TooltipProvider>
     </LangProvider>
   );
 }
