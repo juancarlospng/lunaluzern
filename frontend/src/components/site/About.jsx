@@ -3,10 +3,8 @@ import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
 import { Gamepad2, Disc3, ArrowUpRight } from "lucide-react";
 
-const IMG_GAME =
-  "https://images.pexels.com/photos/19680649/pexels-photo-19680649.jpeg";
-const IMG_CLUB =
-  "https://images.pexels.com/photos/5192266/pexels-photo-5192266.jpeg";
+const IMG_GAME = "/photos/PL125463_lg.jpg";
+const IMG_CLUB = "/photos/PL125259_lg.jpg";
 
 export const About = () => {
   const { t } = useLang();

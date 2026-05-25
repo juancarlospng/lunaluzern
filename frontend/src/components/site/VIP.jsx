@@ -3,8 +3,7 @@ import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
 import { Check, Sparkles } from "lucide-react";
 
-const IMG =
-  "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/84c0fda9b8885af5a94f3bf47b1ee1914bbae9fef1c54f959d5df1aa4d858339.png";
+const IMG = "/photos/PL125147_lg.jpg";
 
 export const VIP = () => {
   const { t } = useLang();

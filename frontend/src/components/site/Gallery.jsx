@@ -3,46 +3,14 @@ import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
 
 const IMAGES = [
-  {
-    src: "https://images.pexels.com/photos/5192266/pexels-photo-5192266.jpeg",
-    alt: "Nightclub crowd",
-    h: "tall",
-  },
-  {
-    src: "https://images.pexels.com/photos/9005458/pexels-photo-9005458.jpeg",
-    alt: "DJ performing",
-    h: "short",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1683744129482-2cdd6645ed29?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
-    alt: "Luxury cocktails",
-    h: "short",
-  },
-  {
-    src: "https://images.pexels.com/photos/19680649/pexels-photo-19680649.jpeg",
-    alt: "Billiards table",
-    h: "tall",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1511512578047-dfb367046420?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
-    alt: "Arcade neon",
-    h: "short",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1571266028243-d220c6a55c7f?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
-    alt: "Lounge bar",
-    h: "tall",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1574391884720-bbc049ec09ad?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
-    alt: "Smoke lights",
-    h: "short",
-  },
-  {
-    src: "https://images.unsplash.com/photo-1545128485-c400e7702796?crop=entropy&cs=srgb&fm=jpg&q=85&w=1200",
-    alt: "Friends cheers",
-    h: "tall",
-  },
+  { src: "/photos/PL125379_md.jpg", alt: "At the billiards table", h: "tall" },
+  { src: "/photos/PL125164_md.jpg", alt: "Style detail", h: "tall" },
+  { src: "/photos/PL125402_md.jpg", alt: "Friends night out", h: "short" },
+  { src: "/photos/PL125438_md.jpg", alt: "Gaming sessions", h: "tall" },
+  { src: "/photos/PL125355_md.jpg", alt: "Backlit lounge", h: "tall" },
+  { src: "/photos/PL125420_md.jpg", alt: "Amour", h: "short" },
+  { src: "/photos/PL125339_md.jpg", alt: "Side profile lounge", h: "short" },
+  { src: "/photos/PL125482_md.jpg", alt: "LUNA crowd", h: "tall" },
 ];
 
 export const Gallery = () => {

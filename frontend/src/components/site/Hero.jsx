@@ -2,8 +2,7 @@ import React from "react";
 import { useLang } from "@/context/LangContext";
 import { ArrowDown, Sparkles } from "lucide-react";
 
-const HERO_BG =
-  "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/947e05a2f84219d7e5456bf1b37bdf83c0763a64cb7eca3e701e56fe972baccb.png";
+const HERO_BG = "/photos/PL125302_lg.jpg";
 
 export const Hero = () => {
   const { t } = useLang();

@@ -5,8 +5,7 @@ import { Sparkles, ArrowUpRight } from "lucide-react";
 
 const BG_TEXTURE =
   "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/894b47451146d382730d52eec9c88781c36149e4fbbfaeb84acebd7446e2251a.png";
-const DJ =
-  "https://images.pexels.com/photos/9005458/pexels-photo-9005458.jpeg";
+const DJ = "/photos/PL125482_lg.jpg";
 
 export const Weekend = () => {
   const { t } = useLang();
