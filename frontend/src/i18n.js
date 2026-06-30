@@ -8,14 +8,14 @@ export const dict = {
       gallery: "Gallery",
       events: "Events",
       location: "Location",
-      guestList: "Guest List",
+      guestList: "Request a Reservation",
     },
     hero: {
       eyebrow: "Luzern · Emmenbrücke",
       title: "LUNA Luzern",
       subtitle: "Game Center by day. Club by night.",
       desc: "A new social entertainment space in Luzern where arcade games, private lounges, music, drinks and weekend events come together.",
-      cta1: "Join the Guest List",
+      cta1: "Request a Reservation",
       cta2: "Explore the Game Center",
       pills: [
         "Friday & Saturday Events",
@@ -46,7 +46,7 @@ export const dict = {
       eyebrow: "Weekend Program",
       title: "Your weekend starts at LUNA.",
       desc: "On Fridays and Saturdays, LUNA transforms into a vibrant club and lounge experience with curated music, drinks, social energy and a stylish crowd.",
-      cta: "Reserve / Join Guest List",
+      cta: "Request a Reservation",
       blocks: [
         {
           tag: "Friday",
@@ -104,7 +104,7 @@ export const dict = {
       eyebrow: "Upcoming Nights",
       title: "Coming up at LUNA",
       desc: "A taste of what's coming. Follow us on Instagram for the latest line-up.",
-      cta: "Join Guest List",
+      cta: "Request a Reservation",
     },
     location: {
       eyebrow: "Find Us",
@@ -117,9 +117,25 @@ export const dict = {
     finalCta: {
       title: "Ready for your next night out?",
       desc: "Come for the games. Stay for the night.",
-      btn1: "Join the Guest List",
-      btn2: "Reserve a Lounge",
+      btn1: "Request a Reservation",
       btn3: "Follow on Instagram",
+    },
+    reservation: {
+      eyebrow: "Private Lounge",
+      title: "Request a reservation",
+      desc: "Send us your preferred date, group size and contact details. We will confirm availability as soon as possible.",
+      emailSubject: "LUNA lounge reservation request",
+      fields: {
+        name: "Name",
+        email: "Email",
+        phone: "Phone",
+        date: "Preferred date",
+        guests: "Guests",
+        message: "Message",
+      },
+      messagePlaceholder: "Tell us about the occasion, arrival time or package wishes.",
+      note: "This static form opens Gmail with the request prefilled. If needed, Gmail will ask you to sign in.",
+      submit: "Send request",
     },
     footer: {
       tagline: "Game Center by day. Club by night.",
@@ -130,7 +146,7 @@ export const dict = {
         social: "Follow",
       },
     },
-    sticky: "Guest List",
+    sticky: "Request a Reservation",
     unavailable: "Not available right now",
   },
   de: {
@@ -142,14 +158,14 @@ export const dict = {
       gallery: "Galerie",
       events: "Events",
       location: "Standort",
-      guestList: "Gästeliste",
+      guestList: "Reservierung anfragen",
     },
     hero: {
       eyebrow: "Luzern · Emmenbrücke",
       title: "LUNA Luzern",
       subtitle: "Tagsüber Game Center. Nachts Club.",
       desc: "Ein neuer Social-Entertainment-Space in Luzern, der Arcade-Spiele, Private Lounges, Musik, Drinks und Weekend-Events vereint.",
-      cta1: "Auf die Gästeliste",
+      cta1: "Reservierung anfragen",
       cta2: "Game Center entdecken",
       pills: [
         "Freitag & Samstag Events",
@@ -180,7 +196,7 @@ export const dict = {
       eyebrow: "Weekend-Programm",
       title: "Dein Wochenende beginnt bei LUNA.",
       desc: "Freitag und Samstag verwandelt sich LUNA in ein lebendiges Club- und Lounge-Erlebnis mit kuratierter Musik, Drinks und stilvoller Crowd.",
-      cta: "Reservieren / Gästeliste",
+      cta: "Reservierung anfragen",
       blocks: [
         {
           tag: "Freitag",
@@ -238,7 +254,7 @@ export const dict = {
       eyebrow: "Kommende Nächte",
       title: "Bald bei LUNA",
       desc: "Ein Vorgeschmack auf das, was kommt. Folge uns auf Instagram für das aktuelle Line-up.",
-      cta: "Gästeliste",
+      cta: "Reservierung anfragen",
     },
     location: {
       eyebrow: "Finde uns",
@@ -251,9 +267,25 @@ export const dict = {
     finalCta: {
       title: "Bereit für deine nächste Nacht?",
       desc: "Komm für die Games. Bleib für die Nacht.",
-      btn1: "Auf die Gästeliste",
-      btn2: "Lounge reservieren",
+      btn1: "Reservierung anfragen",
       btn3: "Auf Instagram folgen",
+    },
+    reservation: {
+      eyebrow: "Private Lounge",
+      title: "Reservierung anfragen",
+      desc: "Sende uns dein Wunschdatum, die Gruppengroesse und deine Kontaktdaten. Wir bestaetigen die Verfuegbarkeit so schnell wie moeglich.",
+      emailSubject: "LUNA Lounge Reservierungsanfrage",
+      fields: {
+        name: "Name",
+        email: "E-Mail",
+        phone: "Telefon",
+        date: "Wunschdatum",
+        guests: "Gaeste",
+        message: "Nachricht",
+      },
+      messagePlaceholder: "Erzaehle uns Anlass, Ankunftszeit oder Paketwuensche.",
+      note: "Dieses statische Formular oeffnet Gmail mit der vorausgefuellten Anfrage. Falls noetig, bittet Gmail dich um Anmeldung.",
+      submit: "Anfrage senden",
     },
     footer: {
       tagline: "Tagsüber Game Center. Nachts Club.",
@@ -264,7 +296,7 @@ export const dict = {
         social: "Folgen",
       },
     },
-    sticky: "Gästeliste",
+    sticky: "Reservierung anfragen",
     unavailable: "Momentan nicht verfügbar",
   },
 };

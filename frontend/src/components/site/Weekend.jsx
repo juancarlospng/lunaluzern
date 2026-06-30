@@ -1,11 +1,10 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
-import { UnavailableCTA } from "@/components/site/UnavailableCTA";
+import { ReservationDialog } from "@/components/site/ReservationDialog";
 import { Sparkles, ArrowUpRight } from "lucide-react";
 
-const BG_TEXTURE =
-  "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/894b47451146d382730d52eec9c88781c36149e4fbbfaeb84acebd7446e2251a.png";
+const BG_TEXTURE = "/photos/PL125379_md.jpg";
 const DJ = "/photos/PL125482_lg.jpg";
 
 export const Weekend = () => {
@@ -44,13 +43,16 @@ export const Weekend = () => {
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/70 md:text-lg">
               {t.weekend.desc}
             </p>
-            <UnavailableCTA
-              testId="weekend-cta"
-              className="btn-gold mt-8"
-            >
-              <Sparkles className="h-3.5 w-3.5" />
-              {t.weekend.cta}
-            </UnavailableCTA>
+            <ReservationDialog testId="weekend-reservation-dialog">
+              <button
+                type="button"
+                data-testid="weekend-cta"
+                className="btn-gold mt-8"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                {t.weekend.cta}
+              </button>
+            </ReservationDialog>
           </div>
           <div ref={r2} className="reveal md:col-span-5">
             <div className="relative overflow-hidden rounded-3xl border border-white/10">

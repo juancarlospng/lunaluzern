@@ -1,6 +1,6 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
-import { UnavailableCTA } from "@/components/site/UnavailableCTA";
+import { ReservationDialog } from "@/components/site/ReservationDialog";
 import { ArrowDown, Sparkles } from "lucide-react";
 
 const HERO_BG = "/photos/PL125302_lg.jpg";
@@ -73,13 +73,16 @@ export const Hero = () => {
           </div>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <UnavailableCTA
-              testId="hero-cta-guestlist"
-              className="btn-gold"
-            >
-              <Sparkles className="h-3.5 w-3.5" />
-              {t.hero.cta1}
-            </UnavailableCTA>
+            <ReservationDialog testId="hero-reservation-dialog">
+              <button
+                type="button"
+                data-testid="hero-cta-guestlist"
+                className="btn-gold"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                {t.hero.cta1}
+              </button>
+            </ReservationDialog>
             <a
               href="#game-center"
               className="btn-secondary"

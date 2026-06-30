@@ -179,6 +179,16 @@ body {
     0 0 60px -10px rgba(255, 0, 127, 0.4);
 }
 
+.nav-reservation-btn {
+  height: 2.1rem;
+  min-height: 2.1rem;
+  padding: 0 1.25rem;
+  align-self: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  line-height: 1;
+}
+
 .btn-secondary {
   position: relative;
   display: inline-flex;

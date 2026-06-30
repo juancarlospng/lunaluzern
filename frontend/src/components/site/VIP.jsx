@@ -1,6 +1,7 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
+import { ReservationDialog } from "@/components/site/ReservationDialog";
 import { Check, Sparkles } from "lucide-react";
 
 const IMG = "/photos/PL125147_lg.jpg";
@@ -57,14 +58,16 @@ export const VIP = () => {
               ))}
             </ul>
 
-            <a
-              href="#final-cta"
-              className="btn-gold mt-10 w-fit"
-              data-testid="vip-cta"
-            >
-              <Sparkles className="h-3.5 w-3.5" />
-              {t.vip.cta}
-            </a>
+            <ReservationDialog testId="vip-reservation-dialog">
+              <button
+                type="button"
+                className="btn-gold mt-10 w-fit"
+                data-testid="vip-cta"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                {t.vip.cta}
+              </button>
+            </ReservationDialog>
           </div>
         </div>
       </div>

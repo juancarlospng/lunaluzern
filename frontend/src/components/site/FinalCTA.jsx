@@ -1,8 +1,8 @@
 import React from "react";
 import { useLang } from "@/context/LangContext";
 import { useReveal } from "@/hooks/useReveal";
-import { UnavailableCTA } from "@/components/site/UnavailableCTA";
-import { Sparkles, Instagram, DoorOpen } from "lucide-react";
+import { ReservationDialog } from "@/components/site/ReservationDialog";
+import { Sparkles, Instagram } from "lucide-react";
 
 export const FinalCTA = () => {
   const { t } = useLang();
@@ -31,17 +31,16 @@ export const FinalCTA = () => {
             {t.finalCta.desc}
           </p>
           <div className="mt-10 flex flex-wrap items-center justify-center gap-3">
-            <UnavailableCTA
-              testId="final-cta-guestlist"
-              className="btn-gold"
-            >
-              <Sparkles className="h-3.5 w-3.5" />
-              {t.finalCta.btn1}
-            </UnavailableCTA>
-            <a href="#vip" className="btn-secondary" data-testid="final-cta-vip">
-              <DoorOpen className="h-3.5 w-3.5" />
-              {t.finalCta.btn2}
-            </a>
+            <ReservationDialog testId="final-reservation-dialog">
+              <button
+                type="button"
+                data-testid="final-cta-guestlist"
+                className="btn-gold"
+              >
+                <Sparkles className="h-3.5 w-3.5" />
+                {t.finalCta.btn1}
+              </button>
+            </ReservationDialog>
             <a
               href="https://www.instagram.com/lunaluzern/"
               target="_blank"

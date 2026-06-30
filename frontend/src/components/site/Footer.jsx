@@ -72,7 +72,7 @@ export const Footer = () => {
             © {new Date().getFullYear()} LUNA Luzern · {t.footer.rights}
           </p>
           <p className="font-display text-[10px] uppercase tracking-[0.32em] text-white/30">
-            Luzern · Emmenbrücke · CH
+            Powered by Blueether
           </p>
         </div>
       </div>

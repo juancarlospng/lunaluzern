@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { useLang } from "@/context/LangContext";
-import { UnavailableCTA } from "@/components/site/UnavailableCTA";
+import { ReservationDialog } from "@/components/site/ReservationDialog";
 import { Sparkles } from "lucide-react";
 
 export const StickyCTA = () => {
@@ -20,14 +20,12 @@ export const StickyCTA = () => {
           : "pointer-events-none translate-y-6 opacity-0"
       }`}
     >
-      <UnavailableCTA
-        testId="sticky-cta"
-        className="btn-gold"
-        side="top"
-      >
-        <Sparkles className="h-3.5 w-3.5" />
-        {t.sticky}
-      </UnavailableCTA>
+      <ReservationDialog testId="sticky-reservation-dialog">
+        <button type="button" data-testid="sticky-cta" className="btn-gold">
+          <Sparkles className="h-3.5 w-3.5" />
+          {t.sticky}
+        </button>
+      </ReservationDialog>
     </div>
   );
 };

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useLang } from "@/context/LangContext";
 import { LunaWordmark } from "@/components/site/MoonGlyph";
-import { UnavailableCTA } from "@/components/site/UnavailableCTA";
+import { ReservationDialog } from "@/components/site/ReservationDialog";
 import { Menu, X, Instagram } from "lucide-react";
 
 export const Navbar = () => {
@@ -36,11 +36,12 @@ export const Navbar = () => {
       data-testid="navbar"
     >
       <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between px-5 md:px-10">
-        <a href="#top" className="flex items-center gap-3" data-testid="nav-logo">
-          <LunaWordmark />
-          <span className="hidden text-[10px] tracking-[0.32em] text-white/40 md:inline font-display">
-            LUZERN
-          </span>
+        <a
+          href="#top"
+          className="flex min-w-[132px] items-center justify-center"
+          data-testid="nav-logo"
+        >
+          <LunaWordmark className="h-9 md:h-11" />
         </a>
 
         <nav className="hidden items-center gap-7 lg:flex" aria-label="Primary">
@@ -88,13 +89,15 @@ export const Navbar = () => {
             <Instagram className="h-4 w-4" />
           </a>
 
-          <UnavailableCTA
-            testId="nav-guestlist"
-            className="hidden md:inline-flex btn-primary"
-            side="bottom"
-          >
-            {t.nav.guestList}
-          </UnavailableCTA>
+          <ReservationDialog testId="nav-reservation-dialog">
+            <button
+              type="button"
+              data-testid="nav-guestlist"
+              className="nav-reservation-btn hidden md:inline-flex btn-primary"
+            >
+              {t.nav.guestList}
+            </button>
+          </ReservationDialog>
 
           <button
             className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/5 lg:hidden"
@@ -110,11 +113,11 @@ export const Navbar = () => {
       {/* Mobile fullscreen menu */}
       {open && (
         <div
-          className="fixed inset-0 z-[100] bg-[#050505]/95 backdrop-blur-2xl lg:hidden"
+          className="fixed inset-0 z-40 bg-[#050505]/95 backdrop-blur-2xl lg:hidden"
           data-testid="mobile-menu"
         >
           <div className="flex items-center justify-between px-5 py-4">
-            <LunaWordmark />
+            <LunaWordmark className="h-10" />
             <button
               onClick={() => setOpen(false)}
               aria-label="Close menu"
@@ -172,13 +175,15 @@ export const Navbar = () => {
                 <Instagram className="h-4 w-4 text-white" />
               </a>
             </div>
-            <UnavailableCTA
-              testId="mobile-guestlist"
-              className="btn-primary mt-6"
-              side="top"
-            >
-              {t.nav.guestList}
-            </UnavailableCTA>
+            <ReservationDialog testId="mobile-reservation-dialog">
+              <button
+                type="button"
+                data-testid="mobile-guestlist"
+                className="btn-primary mt-6"
+              >
+                {t.nav.guestList}
+              </button>
+            </ReservationDialog>
           </nav>
         </div>
       )}

@@ -74,17 +74,17 @@
     "style": "Cinematic, moody, high-contrast. Overlays must be dark (bg-black/40 to bg-black/60) to ensure text legibility.",
     "urls": {
       "hero_bg": {
-        "url": "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/947e05a2f84219d7e5456bf1b37bdf83c0763a64cb7eca3e701e56fe972baccb.png",
+        "url": "/photos/PL125302_lg.jpg",
         "description": "Cinematic lunar nightclub wide angle.",
         "usage": "Hero section background with dark gradient overlay."
       },
       "abstract_texture": {
-        "url": "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/894b47451146d382730d52eec9c88781c36149e4fbbfaeb84acebd7446e2251a.png",
+        "url": "/photos/PL125379_md.jpg",
         "description": "Lunar eclipse abstract aura.",
         "usage": "Background texture for About or Events section."
       },
       "vip_lounge": {
-        "url": "https://static.prod-images.emergentagent.com/jobs/e366c1ba-75c7-406d-ad4c-6d4ed9f1ec23/images/84c0fda9b8885af5a94f3bf47b1ee1914bbae9fef1c54f959d5df1aa4d858339.png",
+        "url": "/photos/PL125147_lg.jpg",
         "description": "Private VIP luxury lounge.",
         "usage": "VIP / Private Rooms section."
       },
