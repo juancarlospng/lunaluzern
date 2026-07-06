@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
 import { useLang } from "@/context/LangContext";
 import { LunaWordmark } from "@/components/site/MoonGlyph";
 import { ReservationDialog } from "@/components/site/ReservationDialog";
@@ -6,8 +7,10 @@ import { Menu, X, Instagram } from "lucide-react";
 
 export const Navbar = () => {
   const { lang, setLang, t } = useLang();
+  const location = useLocation();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const sectionHref = (hash) => (location.pathname === "/" ? hash : `/${hash}`);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -17,13 +20,13 @@ export const Navbar = () => {
   }, []);
 
   const links = [
-    { href: "#concept", label: t.nav.concept },
-    { href: "#weekend", label: t.nav.weekend },
-    { href: "#game-center", label: t.nav.gameCenter },
-    { href: "#vip", label: t.nav.vip },
-    { href: "#gallery", label: t.nav.gallery },
-    { href: "#events", label: t.nav.events },
-    { href: "#location", label: t.nav.location },
+    { href: sectionHref("#concept"), id: "concept", label: t.nav.concept },
+    { href: sectionHref("#weekend"), id: "weekend", label: t.nav.weekend },
+    { href: sectionHref("#game-center"), id: "game-center", label: t.nav.gameCenter },
+    { href: sectionHref("#vip"), id: "vip", label: t.nav.vip },
+    { href: sectionHref("#gallery"), id: "gallery", label: t.nav.gallery },
+    { href: "/events", id: "events", label: t.nav.events },
+    { href: sectionHref("#location"), id: "location", label: t.nav.location },
   ];
 
   return (
@@ -37,7 +40,7 @@ export const Navbar = () => {
     >
       <div className="mx-auto flex h-16 max-w-[1400px] items-center justify-between px-5 md:px-10">
         <a
-          href="#top"
+          href={location.pathname === "/" ? "#top" : "/"}
           className="flex min-w-[132px] items-center justify-center"
           data-testid="nav-logo"
         >
@@ -49,7 +52,7 @@ export const Navbar = () => {
             <a
               key={l.href}
               href={l.href}
-              data-testid={`nav-link-${l.href.replace("#", "")}`}
+              data-testid={`nav-link-${l.id}`}
               className="font-display text-[11px] uppercase tracking-[0.22em] text-white/75 transition-colors hover:text-white"
             >
               {l.label}
@@ -133,7 +136,7 @@ export const Navbar = () => {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                data-testid={`mobile-link-${l.href.replace("#", "")}`}
+                data-testid={`mobile-link-${l.id}`}
                 className="group flex items-center justify-between border-b border-white/8 py-5"
               >
                 <span className="font-display text-2xl uppercase tracking-tight text-white">

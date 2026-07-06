@@ -1,10 +1,14 @@
 import React from "react";
+import { useLocation } from "react-router-dom";
 import { useLang } from "@/context/LangContext";
 import { LunaWordmark } from "@/components/site/MoonGlyph";
 import { Instagram } from "lucide-react";
 
 export const Footer = () => {
   const { t } = useLang();
+  const location = useLocation();
+  const sectionHref = (hash) => (location.pathname === "/" ? hash : `/${hash}`);
+
   return (
     <footer
       className="relative border-t border-white/10 bg-luna-black px-5 pb-10 pt-16 md:px-10"
@@ -26,12 +30,12 @@ export const Footer = () => {
           <FooterCol
             title={t.footer.sections.explore}
             links={[
-              { href: "#concept", label: t.nav.concept },
-              { href: "#weekend", label: t.nav.weekend },
-              { href: "#game-center", label: t.nav.gameCenter },
-              { href: "#vip", label: t.nav.vip },
-              { href: "#gallery", label: t.nav.gallery },
-              { href: "#events", label: t.nav.events },
+              { href: sectionHref("#concept"), label: t.nav.concept },
+              { href: sectionHref("#weekend"), label: t.nav.weekend },
+              { href: sectionHref("#game-center"), label: t.nav.gameCenter },
+              { href: sectionHref("#vip"), label: t.nav.vip },
+              { href: sectionHref("#gallery"), label: t.nav.gallery },
+              { href: "/events", label: t.nav.events },
             ]}
             className="md:col-span-3"
           />
@@ -39,7 +43,7 @@ export const Footer = () => {
           <FooterCol
             title={t.footer.sections.visit}
             links={[
-              { href: "#location", label: t.nav.location },
+              { href: sectionHref("#location"), label: t.nav.location },
               {
                 href: "https://www.google.com/maps/search/?api=1&query=Emmenweidstrasse+16+6020+Emmenbr%C3%BCcke",
                 label: "Google Maps",

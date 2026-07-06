@@ -103,8 +103,8 @@ export const dict = {
     events: {
       eyebrow: "Upcoming Nights",
       title: "Coming up at LUNA",
-      desc: "A taste of what's coming. Follow us on Instagram for the latest line-up.",
-      cta: "Request a Reservation",
+      desc: "Selected event nights at LUNA, led by the official artwork and details for each date.",
+      cta: "View Event",
     },
     location: {
       eyebrow: "Find Us",
@@ -253,8 +253,8 @@ export const dict = {
     events: {
       eyebrow: "Kommende Nächte",
       title: "Bald bei LUNA",
-      desc: "Ein Vorgeschmack auf das, was kommt. Folge uns auf Instagram für das aktuelle Line-up.",
-      cta: "Reservierung anfragen",
+      desc: "Ausgewählte Event-Nights bei LUNA mit offiziellen Artworks und Details zu jedem Datum.",
+      cta: "Event ansehen",
     },
     location: {
       eyebrow: "Finde uns",
