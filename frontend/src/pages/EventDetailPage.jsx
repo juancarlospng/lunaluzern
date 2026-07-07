@@ -70,11 +70,14 @@ const EventHero = ({ event }) => {
           </div>
 
           <h1 className="event-title mt-6 text-[clamp(3.4rem,11vw,9.5rem)]">
-            {event.title}
+            {["gold-atlas", "molten-finale"].includes(event.theme.titleTreatment)
+              ? event.title.split(" ").map((word) => <span key={word}>{word}</span>)
+              : event.title}
           </h1>
           <p className="event-artist-line mt-3">
             {event.featuredArtist}
           </p>
+          {event.tagline && <p className="event-tagline mt-3">{event.tagline}</p>}
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
             <span className="event-date-lockup">{event.displayDate}</span>
